@@ -21284,6 +21284,9 @@ craft
 @source:homebrew/lft_phasor.cpp
 phasor
 
+@source:homebrew/mg68hc11.cpp
+mg68hc11
+
 @source:homebrew/minib.cpp
 minib
 
